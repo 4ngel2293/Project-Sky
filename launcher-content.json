@@ -8,7 +8,7 @@
     "heroRotationSeconds": 6,
     "slides": [
       {
-        "image": "assets/images/discord.webp",
+        "image": "discord.webp",
         "category": "COMMUNITY",
         "title": "Benvenuto in Project Sky",
         "description": "Novità, aggiornamenti e risorse in un unico posto. Entra nella community per restare sempre aggiornato.",
@@ -17,7 +17,7 @@
         "imageFit": "cover"
       },
       {
-        "image": "assets/images/helix.png",
+        "image": "atlas_apps.png",
         "category": "NOVITÀ",
         "title": "Nuovo aggiornamento disponibile",
         "description": "Abbiamo migliorato le prestazioni e corretto diversi bug. Scopri tutte le modifiche nelle note di rilascio.",
@@ -26,7 +26,7 @@
         "imageFit": "cover"
       },
       {
-        "image": "assets/images/carbon.png",
+        "image": "",
         "category": "GUIDA",
         "title": "Come iniziare",
         "description": "Una breve guida per configurare il launcher e avviare il gioco al primo tentativo.",
@@ -40,7 +40,7 @@
         "title": "Community",
         "description": "Chiedi aiuto, condividi le tue idee e conosci altri giocatori.",
         "category": "DISCORD",
-        "image": "assets/images/discord.webp",
+        "image": "discord.webp",
         "buttonLabel": "Entra",
         "buttonUrl": "https://discord.gg/GGRyaxHtd",
         "imageFit": "cover"
@@ -49,7 +49,7 @@
         "title": "Codice e aggiornamenti",
         "description": "Segui lo sviluppo del progetto e scarica le ultime versioni.",
         "category": "GITHUB",
-        "image": "assets/images/jp.jpg",
+        "image": "atlas_apps.png",
         "buttonLabel": "Apri GitHub",
         "buttonUrl": "https://github.com/4ngel2293/Project-Sky",
         "imageFit": "cover"
