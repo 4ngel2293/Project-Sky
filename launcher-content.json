@@ -22,7 +22,7 @@
         "title": "Nuovo aggiornamento disponibile",
         "description": "Abbiamo migliorato le prestazioni e corretto diversi bug. Scopri tutte le modifiche nelle note di rilascio.",
         "buttonLabel": "Leggi le novità",
-        "buttonUrl": "https://github.com/4angel2293/Project-Sky/releases",
+        "buttonUrl": "https://github.com/4ngel2293/Project-Sky/releases",
         "imageFit": "cover"
       },
       {
@@ -31,7 +31,7 @@
         "title": "Come iniziare",
         "description": "Una breve guida per configurare il launcher e avviare il gioco al primo tentativo.",
         "buttonLabel": "Apri la guida",
-        "buttonUrl": "https://github.com/4angel2293/Project-Sky",
+        "buttonUrl": "https://github.com/4ngel2293/Project-Sky",
         "imageFit": "cover"
       }
     ],
@@ -51,7 +51,7 @@
         "category": "GITHUB",
         "image": "assets/images/jp.jpg",
         "buttonLabel": "Apri GitHub",
-        "buttonUrl": "https://github.com/4angel2293/Project-Sky",
+        "buttonUrl": "https://github.com/4ngel2293/Project-Sky",
         "imageFit": "cover"
       },
       {
@@ -60,7 +60,7 @@
         "category": "SUPPORTO",
         "image": "",
         "buttonLabel": "Apri una segnalazione",
-        "buttonUrl": "https://github.com/4angel2293/Project-Sky/issues",
+        "buttonUrl": "https://github.com/4ngel2293/Project-Sky/issues",
         "imageFit": "cover"
       }
     ]
