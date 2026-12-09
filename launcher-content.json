@@ -1,1 +1,99 @@
-{ "slides": [] }
+{
+  "homeTab": {
+    "id": "home",
+    "label": "Home",
+    "icon": "home_outlined",
+    "title": "Home",
+    "greetingEnabled": true,
+    "heroRotationSeconds": 6,
+    "slides": [
+      {
+        "image": "assets/images/discord.webp",
+        "category": "COMMUNITY",
+        "title": "Benvenuto in Project Sky",
+        "description": "Novità, aggiornamenti e risorse in un unico posto. Entra nella community per restare sempre aggiornato.",
+        "buttonLabel": "Unisciti al Discord",
+        "buttonUrl": "https://discord.gg/GGRyaxHtd",
+        "imageFit": "cover"
+      },
+      {
+        "image": "assets/images/helix.png",
+        "category": "NOVITÀ",
+        "title": "Nuovo aggiornamento disponibile",
+        "description": "Abbiamo migliorato le prestazioni e corretto diversi bug. Scopri tutte le modifiche nelle note di rilascio.",
+        "buttonLabel": "Leggi le novità",
+        "buttonUrl": "https://github.com/4angel2293/Project-Sky/releases",
+        "imageFit": "cover"
+      },
+      {
+        "image": "assets/images/carbon.png",
+        "category": "GUIDA",
+        "title": "Come iniziare",
+        "description": "Una breve guida per configurare il launcher e avviare il gioco al primo tentativo.",
+        "buttonLabel": "Apri la guida",
+        "buttonUrl": "https://github.com/4angel2293/Project-Sky",
+        "imageFit": "cover"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Community",
+        "description": "Chiedi aiuto, condividi le tue idee e conosci altri giocatori.",
+        "category": "DISCORD",
+        "image": "assets/images/discord.webp",
+        "buttonLabel": "Entra",
+        "buttonUrl": "https://discord.gg/GGRyaxHtd",
+        "imageFit": "cover"
+      },
+      {
+        "title": "Codice e aggiornamenti",
+        "description": "Segui lo sviluppo del progetto e scarica le ultime versioni.",
+        "category": "GITHUB",
+        "image": "assets/images/jp.jpg",
+        "buttonLabel": "Apri GitHub",
+        "buttonUrl": "https://github.com/4angel2293/Project-Sky",
+        "imageFit": "cover"
+      },
+      {
+        "title": "Segnala un problema",
+        "description": "Hai trovato un bug o hai un suggerimento? Scrivilo qui e lo guardiamo.",
+        "category": "SUPPORTO",
+        "image": "",
+        "buttonLabel": "Apri una segnalazione",
+        "buttonUrl": "https://github.com/4angel2293/Project-Sky/issues",
+        "imageFit": "cover"
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "id": "news",
+      "label": "News",
+      "icon": "web_rounded",
+      "title": "News",
+      "greetingEnabled": false,
+      "heroRotationSeconds": 0,
+      "slides": [],
+      "cards": [
+        {
+          "title": "Prima news",
+          "description": "Qui puoi scrivere gli annunci importanti del progetto.",
+          "category": "ANNUNCIO",
+          "image": "",
+          "buttonLabel": "",
+          "buttonUrl": "",
+          "imageFit": "cover"
+        },
+        {
+          "title": "Seconda news",
+          "description": "Aggiungi quante schede vuoi copiando e modificando questo blocco.",
+          "category": "INFO",
+          "image": "",
+          "buttonLabel": "",
+          "buttonUrl": "",
+          "imageFit": "cover"
+        }
+      ]
+    }
+  ]
+}
